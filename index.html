@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreamy Quest ✨</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <main class="container">
+
+        <section class="card" id="welcome">
+            <div class="decoration">✧･ﾟ: *✧･ﾟ:*</div>
+
+            <div class="emoji">🌙</div>
+
+            <h1>Dreamy Quest</h1>
+
+            <p class="subtitle">
+                Маленька пригода для особливої людини
+            </p>
+
+            <p class="description">
+                Попереду на тебе чекають 5 загадкових рівнів.
+                Пройди їх усі, щоб отримати свій сюрприз 💗
+            </p>
+
+            <button id="startBtn">Почати пригоду ✨</button>
+
+            <div class="decoration bottom">♡ ♡ ♡</div>
+        </section>
+
+        <section class="card hidden" id="game">
+            <div class="top-info">
+                <span id="levelText">Рівень 1 / 5</span>
+                <span id="progressText">0%</span>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="emoji" id="levelEmoji">🔮</div>
+
+            <h2 id="question">Загадка</h2>
+
+            <p class="description">
+                Відповідай правильно, щоб перейти далі
+            </p>
+
+            <input
+                type="text"
+                id="answerInput"
+                placeholder="Твоя відповідь..."
+                autocomplete="off"
+            >
+
+            <p id="message"></p>
+
+            <button id="checkBtn">Відповісти 💫</button>
+        </section>
+
+        <section class="card hidden" id="reward">
+            <div class="emoji">🎉</div>
+
+            <h1>Ти це зробила!</h1>
+
+            <p class="subtitle">
+                Усі рівні пройдено!
+            </p>
+
+            <p class="description">
+                А тепер настав час отримати твій сюрприз...
+            </p>
+
+            <div class="gift" id="gift"></div>
+
+            <p id="giftName"></p>
+
+            <p class="final-message">
+                І пам'ятай: ти особлива 💗
+            </p>
+
+            <button id="restartBtn">Пройти ще раз ↻</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
