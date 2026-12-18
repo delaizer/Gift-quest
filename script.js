@@ -30,11 +30,8 @@ const levels = [
 const gifts = [
     { emoji: "💝", name: "Серце" },
     { emoji: "🧸", name: "Ведмедик" },
-    { emoji: "🎁", name: "Подарунок" },
     { emoji: "🌹", name: "Троянда" },
-    { emoji: "🎂", name: "Торт" },
     { emoji: "💐", name: "Букет" },
-    { emoji: "🚀", name: "Ракета" }
 ];
 
 let currentLevel = 0;
